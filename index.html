@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lamplight Studio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="scene" aria-label="Interactive floor lamp">
+      <div class="lamp">
+        <div class="beam"></div>
+        <div class="shade"></div>
+        <div class="stem"></div>
+        <div class="leg left"></div><div class="leg middle"></div><div class="leg right"></div>
+        <div class="shadow"></div>
+        <button class="cord" type="button" aria-label="Turn lamp on" aria-pressed="false"><span></span></button>
+      </div>
+      <p class="hint">Pull to turn on</p>
+    </section>
+    <section class="panel" aria-labelledby="title" inert>
+      <header><span>✦ &nbsp; LAMPLIGHT STUDIO</span><span class="lit">● LIT</span></header>
+      <h1 id="title">Welcome back.<em>The light’s on for you.</em></h1>
+      <form>
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="you@example.com" autocomplete="off" required>
+        <label for="password">Password</label>
+        <div class="password"><input id="password" type="password" placeholder="Enter a demo password" autocomplete="off" required><button type="button" class="show" aria-controls="password" aria-pressed="false">Show</button></div>
+        <button class="submit">Sign in &nbsp; →</button>
+        <p class="status" role="status">Interactive demo · use sample credentials.</p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
